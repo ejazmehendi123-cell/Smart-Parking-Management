@@ -198,7 +198,7 @@ $$\text{fee} = 50.00 \times \left\lceil \frac{\text{duration\_seconds}}{10800} \
    - A digital ticket pops up with a scannable SVG QR code and booking reference `SP-XXXX`.
 3. **Gate Boom Barrier Check-in**:
    - In the modal, click **Simulate Gate Check-In** (or switch to **Operator** mode and scan the QR token).
-   - Boom barrier opens, the slot transitions atomically to **OCCUPIED**, and the **Live Session Tracker** activates.
+   - Boom barrier opens, the slot transitions atomically to **OCCUPIED** and the **Live Session Tracker** activates.
 4. **Live Elapsed Cost Ticker**:
    - Under the **Parked Session** tab, view the real-time clock and live cost accumulating at ₹50 per 3-hour interval.
 5. **Exit & Checkout**:
