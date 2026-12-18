@@ -208,7 +208,7 @@ $$\text{fee} = 50.00 \times \left\lceil \frac{\text{duration\_seconds}}{10800} \
    - An official printable **Tax Receipt** is rendered with transaction ID `TXN-XXXX`.
 6. **Executive Analytics**:
    - Switch to the **Admin** role via the navbar.
-   - View live facility occupancy gauges, revenue breakdown by payment method, and immutable audit logs.
+   - View live facility occupancy gauges, revenue breakdown by payment method and immutable audit logs.
 
 ---
 
