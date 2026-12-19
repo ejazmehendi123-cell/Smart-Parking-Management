@@ -1,4 +1,4 @@
-# SmartPark — Smart Parking Reservation, Management & Billing System
+# SmartPark — Smart Parking Reservation Management & Billing System
 
 [![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.3.5-brightgreen.svg?logo=springboot)](https://spring.io/projects/spring-boot)
 [![Java](https://img.shields.io/badge/Java-21_LTS-orange.svg?logo=openjdk)](https://openjdk.org/)
