@@ -19,7 +19,7 @@ A complete, production-grade automated parking reservation, boom barrier QR gate
 3. **Automated Gate Scanner & Operator Console**: Fast camera / barcode / token authorization, walk-in entry, and parked vehicle live status tracking.
 4. **Deterministic Billing Engine**: Strictly enforces **₹50 for every 3-hour block or fraction thereof** ($\text{fee} = 50 \times \lceil\text{duration\_seconds} / 10800\rceil$) computed with `BigDecimal`.
 5. **Live Session Cost Ticker**: Animated elapsed timer and real-time accumulating cost calculator for active parked vehicles.
-6. **Simulated Payment Gateway & Tax Invoices**: 1-click instant approval for UPI, Card, and Cash with official printable tax receipts.
+6. **Simulated Payment Gateway & Tax Invoices**: 1-click instant approval for UPI, Card and Cash with official printable tax receipts.
 7. **Executive Analytics & Occupancy Dashboard**: Visual gauges for live occupancy, revenue by payment channel, revenue by facility, and peak utilization hours.
 8. **User Governance & Audit Trail**: Comprehensive administrative logs tracking actors, actions, and timestamps.
 9. **Defensive Programming & Jakarta Bean Validation**: Enforces vehicle registration regex patterns, non-null slot IDs, future timestamps, and global `@RestControllerAdvice`.
