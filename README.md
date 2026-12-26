@@ -254,4 +254,4 @@ Copy and submit the repository link in Google Classroom.
 
 ### Option B: Submitting as a Zipped Project Folder
 The project includes a root `.gitignore` that excludes large build artifacts (`node_modules/`, `target/`).
-Right-click the `Smart Parking System` folder $\rightarrow$ **Send to $\rightarrow$ Compressed (zipped) folder**, then upload the resulting `.zip` to Google Classroom.
+Right-click the `Smart Parking System` folder $\rightarrow$ **Send to $\rightarrow$ Compressed (zipped) folder** then upload the resulting `.zip` to Google Classroom.
